@@ -1,0 +1,23 @@
+# 核心框架：文档切分、向量库集成与本地向量化
+langchain==0.3.27
+langchain-core>=0.3.76,<0.4
+langchain-text-splitters>=0.3.9,<0.4
+langchain-chroma==0.2.6
+langchain-huggingface==0.1.2
+chromadb>=1.0.20,<2
+sentence-transformers==4.1.0
+pypdf==5.4.0
+backports.tarfile==1.2.0
+
+# ChromaDB 1.x 是 langchain-chroma 0.2.6 的明确要求；
+# 这里使用 LangChain 0.3.x 范围，避免解析到不兼容的 1.x 主版本。
+
+# torch 会由 sentence-transformers 自动安装；run/build 会先尝试安装较小 CPU 版。
+
+# DeepSeek OpenAI 兼容接口、环境配置与桌面界面
+openai==1.93.0
+PyQt5==5.15.11
+python-dotenv==1.1.0
+
+# onedir EXE 打包
+pyinstaller==6.15.0
